@@ -10,3 +10,4 @@ Ideas/Plan for Century Succession - October 2015
    * Modify Climate library to have optional input of separate climate region definition.
 * Change maximum ANPP to be a functional solar radiation, LAI, and Light Use Efficiency.
 * How to allow max Biomass to vary spatially?  This could also be a spatial input.  Or it could be weighted by maximum ANPP?
+* Add energy budget equations/outputs (to be developed with Jason McLachlan)
